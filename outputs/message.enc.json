@@ -1,0 +1,6 @@
+{
+  "mode": "AES-GCM",
+  "nonce_b64": "3MvVH3Wx3KlVrTN1",
+  "ciphertext_b64": "PbPQ11fcWhSzAmGq2Nz5FRHjaC+rmYkyVyFsiw==",
+  "sha256_plaintext": "667ffcbbc67551c36747b33f6f4c0e90f58afd36bfe3f26ced919418402a8740"
+}
