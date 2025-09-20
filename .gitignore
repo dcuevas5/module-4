@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# Keys and secrets
+keys/aes.key
+keys/*.pem
+
+# Outputs
+outputs/*
+
+# OS cruft
+.DS_Store
+Thumbs.db

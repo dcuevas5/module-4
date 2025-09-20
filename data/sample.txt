@@ -1,0 +1,1 @@
+Hello from the RBAC Crypto Mini-App demo.

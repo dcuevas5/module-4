@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "salt_hex": "757ebce7e378b9ab6ac942115c9754b5",
+      "hash_hex": "5db83359a06a3179686997327c1540491c65b16364cc6a0b10a6a28166d5fb77",
+      "role": "admin"
+    },
+    {
+      "username": "alice",
+      "salt_hex": "6cc00ee3a78be001ecd04cb7cf07e95e",
+      "hash_hex": "87a9625b4ac89ce7d077d7673ed449a34f750d26f906b164f23088d9204dd2ee",
+      "role": "user"
+    },
+    {
+      "username": "david",
+      "salt_hex": "ee45f098633d2101136fe063249ee370",
+      "hash_hex": "740a09eb99f35dee2ea5ea27a6d62c0a4f2928ac854a718f5dd7fd3f7dd0ba0c",
+      "role": "user"
+    }
+  ],
+  "kdf": "PBKDF2-HMAC-SHA256",
+  "iterations": 200000
+}
